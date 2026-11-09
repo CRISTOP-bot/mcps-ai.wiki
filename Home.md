@@ -1,6 +1,6 @@
 # mcps-ai
 
-**8 MCP servers, 150+ tools** para agentes de IA: Claude, OpenCode, Kiro, Cursor, Windsurf, OpenClaw y más.
+**14 MCP servers, 220+ tools** para agentes de IA: Claude, OpenCode, Kiro, Cursor, Windsurf, OpenClaw y más.
 
 [![CI](https://github.com/CRISTOP-bot/mcps-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/CRISTOP-bot/mcps-ai/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/mcps-ai)](https://www.npmjs.com/package/mcps-ai)
@@ -32,6 +32,12 @@ cd mcps-ai
 | **System** | 18 | CPU/RAM/procesos/red/batería |
 | **Web** | 4 | Búsqueda Bing + fetch + noticias + clima |
 | **Browser** | 17 | Control de Chrome/Chromium vía Playwright |
+| **GitHub** | 16 | Repos, issues, PRs, releases y gists |
+| **Discord** | 11 | Mensajes, reacciones, canales, webhooks |
+| **Spotify** | 14 | Playback, playlists, colas, dispositivos |
+| **Slack** | 11 | Mensajes, DMs, canales, reacciones, pins |
+| **Notion** | 11 | Páginas, bases de datos, bloques, búsqueda |
+| **Home Assistant** | 11 | Estados, servicios, historial del hogar |
 
 ## Navegación
 
@@ -44,6 +50,12 @@ cd mcps-ai
 - [[System-MCP]] — Tu máquina desde el agente
 - [[Web-MCP]] — Búsqueda y fetch
 - [[Browser-MCP]] — Automatización de navegador
+- [[GitHub-MCP]] — Repos, issues, PRs
+- [[Discord-MCP]] — Bot de Discord
+- [[Spotify-MCP]] — Control de Spotify
+- [[Slack-MCP]] — Bot de Slack
+- [[Notion-MCP]] — Notion API
+- [[HomeAssistant-MCP]] — Hogar inteligente
 - [[Configuración-por-Agente]] — OpenCode, Claude, Kiro, Cursor, Windsurf, OpenClaw
 - [[Seguridad]] — Manejo de credenciales
 - [[Troubleshooting]] — Problemas comunes

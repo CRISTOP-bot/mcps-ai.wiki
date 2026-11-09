@@ -1,6 +1,6 @@
 # mcps-ai
 
-**14 MCP servers, 220+ tools** para agentes de IA: Claude, OpenCode, Kiro, Cursor, Windsurf, OpenClaw y más.
+**15 MCP servers, 230+ tools** para agentes de IA: Claude, OpenCode, Kiro, Cursor, Windsurf, OpenClaw y más.
 
 [![CI](https://github.com/CRISTOP-bot/mcps-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/CRISTOP-bot/mcps-ai/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/mcps-ai)](https://www.npmjs.com/package/mcps-ai)
@@ -38,6 +38,7 @@ cd mcps-ai
 | **Slack** | 11 | Mensajes, DMs, canales, reacciones, pins |
 | **Notion** | 11 | Páginas, bases de datos, bloques, búsqueda |
 | **Home Assistant** | 11 | Estados, servicios, historial del hogar |
+| **Orchestrator** | 12 | Director + workers multi-agente, blackboard compartida |
 
 ## Navegación
 
@@ -56,6 +57,7 @@ cd mcps-ai
 - [[Slack-MCP]] — Bot de Slack
 - [[Notion-MCP]] — Notion API
 - [[HomeAssistant-MCP]] — Hogar inteligente
+- [[Orchestrator-MCP]] — Equipo multi-agente (Director)
 - [[Configuración-por-Agente]] — OpenCode, Claude, Kiro, Cursor, Windsurf, OpenClaw
 - [[Seguridad]] — Manejo de credenciales
 - [[Troubleshooting]] — Problemas comunes

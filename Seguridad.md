@@ -64,3 +64,16 @@ git ls-files | grep -E "\.env$|\.env\.|credentials.json"
 - System MCP enmascara secrets en env_vars
 - Worker Telegram solo responde a usuarios autorizados
 - Gmail solo scopes necesarios
+
+## Filesystem MCP — autorización de rutas (actualizado)
+
+- Confinado a `$HOME` y `/tmp`, resueltos con `realpath()` (relativo y symlinks resueltos antes de comparar)
+- Comparación real con `commonpath` — los prefijos parecidos (`/tmp2_evil`) **no** pasan
+- Denylist de sensibles incluso dentro de dirs permitidos: `.ssh`, `.gnupg`, `.aws`, `.azure`, `.kube`, `.env*` (excepto `.env.example`), `id_rsa/id_ed25519`, `.npmrc`, `.netrc`, `.git-credentials`, `*.pem`, `*.key`, `*.p12`, `github-token*`
+- `fs_disk_usage` valida el path como el resto
+- Cap de 2MB en lectura, cap de 1000 entradas en listados, permisos solo octales válidos
+
+## Credenciales en el instalador
+
+- `.env` y backups (`.bak.*`) con permisos 600
+- El instalador y `mcps-ai update` normalizan permisos de todos los `.env` del repo copiado
